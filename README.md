@@ -646,7 +646,12 @@ The project demonstrates the practical workflow of building and analyzing recomm
 4. Koren, Y., Bell, R., & Volinsky, C. (2009). [Matrix factorization techniques for recommender systems](https://doi.org/10.1109/MC.2009.263). *Computer, 42*(8), 30–37.
 5. [scikit-learn documentation](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.TruncatedSVD.html).
 6. [SciPy sparse matrix documentation](https://docs.scipy.org/doc/scipy/reference/sparse.html).
-7. [Streamlit documentation](https://docs.streamlit.io/).
+
+7. ## Live Interactive Dashboard
+
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://dsa4060-electronics-recommender.streamlit.app/)
+
+[Launch the E-Commerce Recommender Dashboard](https://dsa4060-electronics-recommender.streamlit.app/)
 
 ---
 
